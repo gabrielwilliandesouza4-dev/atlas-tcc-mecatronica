@@ -16,3 +16,4 @@ Abra `index.html` em um navegador moderno. Não requer instalação ou servidor.
 Esta versão é um protótipo front-end. Os dados ficam no `localStorage` do navegador e não sincronizam entre dispositivos. Não há autenticação nem banco de dados remoto. Para uso definitivo, conectar a um backend (por exemplo, Supabase), implementar autenticação e backup.
 
 As informações técnicas foram transcritas da descrição inicial. Campos não definidos estão marcados como pendentes ou a validar. O diagrama é conceitual e não substitui esquema elétrico validado.
+Publicação do ATLAS pelo GitHub Pages
